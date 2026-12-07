@@ -4,7 +4,7 @@
 # (zero runtime deps), so no node_modules is copied. Build locally with:
 #   npm ci && npm run build && docker build -t gitlab-ci-generator .
 # Pinned base (no :latest); bump deliberately.
-FROM node:24-alpine
+FROM node:26-alpine
 ENV NODE_ENV=production
 WORKDIR /app
 COPY dist ./dist
